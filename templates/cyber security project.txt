@@ -1,0 +1,3 @@
+AI Phishing URL Detection + Browser Extension
+2️⃣ College WiFi Intrusion Detection System
+3️⃣ USB Malware Detection System for Lab Computers
